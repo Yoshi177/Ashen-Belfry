@@ -1,0 +1,1381 @@
+fileFormatVersion: 2
+guid: 294cb38e790d2b54da57c9e7b7ebb99f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8690709495870085379
+    second: Citizens_0
+  - first:
+      213: -6076816174668991724
+    second: Citizens_1
+  - first:
+      213: -1350896143728418716
+    second: Citizens_2
+  - first:
+      213: 6945632564639875759
+    second: Citizens_3
+  - first:
+      213: 2423573688017021260
+    second: Citizens_4
+  - first:
+      213: 6864301922152208927
+    second: Citizens_5
+  - first:
+      213: 7133749681627438870
+    second: Citizens_6
+  - first:
+      213: -4882220880706662986
+    second: Citizens_7
+  - first:
+      213: -1422082850024915856
+    second: Citizens_8
+  - first:
+      213: 8213570805771833042
+    second: Citizens_9
+  - first:
+      213: -658556010099152245
+    second: Citizens_10
+  - first:
+      213: 3541097754918597778
+    second: Citizens_11
+  - first:
+      213: 870741707297902359
+    second: Citizens_12
+  - first:
+      213: 5270858219699541374
+    second: Citizens_13
+  - first:
+      213: 1106339380106289837
+    second: Citizens_14
+  - first:
+      213: -4212225448129787552
+    second: Citizens_15
+  - first:
+      213: 1678076810941554878
+    second: Citizens_16
+  - first:
+      213: 7898819407455697660
+    second: Citizens_17
+  - first:
+      213: -1724824820310348186
+    second: Citizens_18
+  - first:
+      213: 5761362064939388859
+    second: Citizens_19
+  - first:
+      213: 4826603739817239175
+    second: Citizens_20
+  - first:
+      213: -7292544609037833405
+    second: Citizens_21
+  - first:
+      213: -2737066827763571150
+    second: Citizens_22
+  - first:
+      213: -8664078254386104979
+    second: Citizens_23
+  - first:
+      213: 6850174809591262280
+    second: Citizens_24
+  - first:
+      213: -8792157442430672729
+    second: Citizens_25
+  - first:
+      213: -927535270693579058
+    second: Citizens_26
+  - first:
+      213: -6643595030661233715
+    second: Citizens_27
+  - first:
+      213: 7064107630115259251
+    second: Citizens_28
+  - first:
+      213: 1096797586920705535
+    second: Citizens_29
+  - first:
+      213: -1042753195164979340
+    second: Citizens_30
+  - first:
+      213: 8156271268107297037
+    second: Citizens_31
+  - first:
+      213: 5867409427118320518
+    second: Citizens_32
+  - first:
+      213: -6804728839146949407
+    second: Citizens_33
+  - first:
+      213: -3251635577755054417
+    second: Citizens_34
+  - first:
+      213: -5303542134048442191
+    second: Citizens_35
+  - first:
+      213: 3591134480326393506
+    second: Citizens_36
+  - first:
+      213: 6281027405552197889
+    second: Citizens_37
+  - first:
+      213: 5076268216562215148
+    second: Citizens_38
+  - first:
+      213: -3964192123826462755
+    second: Citizens_39
+  - first:
+      213: 1778675826397484281
+    second: Citizens_40
+  - first:
+      213: -4845198953719868086
+    second: Citizens_41
+  - first:
+      213: 3991275415517278320
+    second: Citizens_42
+  - first:
+      213: -4044706341842629867
+    second: Citizens_43
+  - first:
+      213: -9047769645611888191
+    second: Citizens_44
+  - first:
+      213: 7937383716872194931
+    second: Citizens_45
+  - first:
+      213: -3529402895257097634
+    second: Citizens_46
+  - first:
+      213: -5420897749318859930
+    second: Citizens_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Citizens_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 871
+        width: 83
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6ac8442c5646780800000000000000
+      internalID: -8690709495870085379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 885
+        width: 121
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413b18fa2efcaaba0800000000000000
+      internalID: -6076816174668991724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_2
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 943
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4606f985d17a04de0800000000000000
+      internalID: -1350896143728418716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 975
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2cebb9408d36060800000000000000
+      internalID: 6945632564639875759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_4
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 893
+        width: 75
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49ec39bd6342a120800000000000000
+      internalID: 2423573688017021260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_5
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 939
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ad9e4ca36e24f50800000000000000
+      internalID: 6864301922152208927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_6
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 979
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f95f90a8b200360800000000000000
+      internalID: 7133749681627438870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 875
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd0c72e9fdde3cb0800000000000000
+      internalID: -4882220880706662986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_8
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 959
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cf613be2fb34ce0800000000000000
+      internalID: -1422082850024915856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_9
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 933
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de8c8761277cf170800000000000000
+      internalID: 8213570805771833042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_10
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 877
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a67594cc65cd6f0800000000000000
+      internalID: -658556010099152245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_11
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 861
+        width: 71
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2943bd485a1842130800000000000000
+      internalID: 3541097754918597778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_12
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 937
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fcb9a28fe751c00800000000000000
+      internalID: 870741707297902359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_13
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 951
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7593a6ef99d52940800000000000000
+      internalID: 5270858219699541374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_14
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 939
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2e248fdc18a5f00800000000000000
+      internalID: 1106339380106289837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_15
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 917
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0690d52b54b2b85c0800000000000000
+      internalID: -4212225448129787552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_16
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 0
+        width: 769
+        height: 888
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0edfdf7f9b94710800000000000000
+      internalID: 1678076810941554878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_17
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 893
+        width: 253
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfabb5eb66e3e9d60800000000000000
+      internalID: 7898819407455697660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_18
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 887
+        width: 65
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66eef95e6f03018e0800000000000000
+      internalID: -1724824820310348186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_19
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 949
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf8f17e54874ff40800000000000000
+      internalID: 5761362064939388859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_20
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 890
+        width: 91
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782e067678a8bf240800000000000000
+      internalID: 4826603739817239175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_21
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 974
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b2c9dc05dabca90800000000000000
+      internalID: -7292544609037833405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_22
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 997
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236a5a4c83cf30ad0800000000000000
+      internalID: -2737066827763571150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_23
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 977
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65312d5bb203c780800000000000000
+      internalID: -8664078254386104979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_24
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 979
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c240f02b5b01f50800000000000000
+      internalID: 6850174809591262280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_25
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 887
+        width: 137
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0ec92936bfbf580800000000000000
+      internalID: -8792157442430672729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_26
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 878
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6d9a9e59bb023f0800000000000000
+      internalID: -927535270693579058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_27
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 915
+        width: 25
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc303e5d4853dc3a0800000000000000
+      internalID: -6643595030661233715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_28
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 978
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373852c5670c80260800000000000000
+      internalID: 7064107630115259251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_29
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 909
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd0aee189b983f00800000000000000
+      internalID: 1096797586920705535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_30
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 886
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fa9c56e756781f0800000000000000
+      internalID: -1042753195164979340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_31
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 893
+        width: 193
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01a24b2185e03170800000000000000
+      internalID: 8156271268107297037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_32
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 879
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b6a2f79c93d6150800000000000000
+      internalID: 5867409427118320518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_33
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 915
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e43acd7c2fb091a0800000000000000
+      internalID: -6804728839146949407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_34
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 901
+        width: 227
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae43e08baedfd2d0800000000000000
+      internalID: -3251635577755054417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_35
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 943
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8b9b847880666b0800000000000000
+      internalID: -5303542134048442191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_36
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 945
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aef28088c546d130800000000000000
+      internalID: 3591134480326393506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 369
+        height: 863
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101ae64a521ba2750800000000000000
+      internalID: 6281027405552197889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_38
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 450
+        height: 878
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8ebc83c07827640800000000000000
+      internalID: 5076268216562215148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_39
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 858
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf1ced344c5cf8c0800000000000000
+      internalID: -3964192123826462755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_40
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 849
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f41ff28d302fa810800000000000000
+      internalID: 1778675826397484281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 677
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45de69f83562ccb0800000000000000
+      internalID: -4845198953719868086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_42
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 62
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07038aef7dbd36730800000000000000
+      internalID: 3991275415517278320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_43
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 47
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b43b903015ed7c0800000000000000
+      internalID: -4044706341842629867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_44
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 63
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1ddb7c17ddf6280800000000000000
+      internalID: -9047769645611888191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_45
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 36
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b032abf60472e60800000000000000
+      internalID: 7937383716872194931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_46
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 19
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a27fe24ca050fc0800000000000000
+      internalID: -3529402895257097634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Citizens_47
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 17
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6638228d73a15c4b0800000000000000
+      internalID: -5420897749318859930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Citizens_0: -8690709495870085379
+      Citizens_1: -6076816174668991724
+      Citizens_10: -658556010099152245
+      Citizens_11: 3541097754918597778
+      Citizens_12: 870741707297902359
+      Citizens_13: 5270858219699541374
+      Citizens_14: 1106339380106289837
+      Citizens_15: -4212225448129787552
+      Citizens_16: 1678076810941554878
+      Citizens_17: 7898819407455697660
+      Citizens_18: -1724824820310348186
+      Citizens_19: 5761362064939388859
+      Citizens_2: -1350896143728418716
+      Citizens_20: 4826603739817239175
+      Citizens_21: -7292544609037833405
+      Citizens_22: -2737066827763571150
+      Citizens_23: -8664078254386104979
+      Citizens_24: 6850174809591262280
+      Citizens_25: -8792157442430672729
+      Citizens_26: -927535270693579058
+      Citizens_27: -6643595030661233715
+      Citizens_28: 7064107630115259251
+      Citizens_29: 1096797586920705535
+      Citizens_3: 6945632564639875759
+      Citizens_30: -1042753195164979340
+      Citizens_31: 8156271268107297037
+      Citizens_32: 5867409427118320518
+      Citizens_33: -6804728839146949407
+      Citizens_34: -3251635577755054417
+      Citizens_35: -5303542134048442191
+      Citizens_36: 3591134480326393506
+      Citizens_37: 6281027405552197889
+      Citizens_38: 5076268216562215148
+      Citizens_39: -3964192123826462755
+      Citizens_4: 2423573688017021260
+      Citizens_40: 1778675826397484281
+      Citizens_41: -4845198953719868086
+      Citizens_42: 3991275415517278320
+      Citizens_43: -4044706341842629867
+      Citizens_44: -9047769645611888191
+      Citizens_45: 7937383716872194931
+      Citizens_46: -3529402895257097634
+      Citizens_47: -5420897749318859930
+      Citizens_5: 6864301922152208927
+      Citizens_6: 7133749681627438870
+      Citizens_7: -4882220880706662986
+      Citizens_8: -1422082850024915856
+      Citizens_9: 8213570805771833042
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

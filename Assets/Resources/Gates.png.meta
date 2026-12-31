@@ -1,0 +1,1329 @@
+fileFormatVersion: 2
+guid: b18551f33b70c0748a6303f0cd48e472
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2179673419495629613
+    second: Gates_0
+  - first:
+      213: 1046721849985281810
+    second: Gates_1
+  - first:
+      213: -8266205516308540991
+    second: Gates_2
+  - first:
+      213: 3913679822540184414
+    second: Gates_3
+  - first:
+      213: -978789220738868621
+    second: Gates_4
+  - first:
+      213: 7699603113314629526
+    second: Gates_5
+  - first:
+      213: 4629628604013143122
+    second: Gates_6
+  - first:
+      213: 5203916917090144925
+    second: Gates_7
+  - first:
+      213: -4797321201514190389
+    second: Gates_8
+  - first:
+      213: -3032741563087178337
+    second: Gates_9
+  - first:
+      213: -5182076944176861701
+    second: Gates_10
+  - first:
+      213: -5317972286525834481
+    second: Gates_11
+  - first:
+      213: -2847049634261430945
+    second: Gates_12
+  - first:
+      213: -7224516019445972353
+    second: Gates_13
+  - first:
+      213: -1634281809913019485
+    second: Gates_14
+  - first:
+      213: -5011080397509986734
+    second: Gates_15
+  - first:
+      213: -6839631973504342219
+    second: Gates_16
+  - first:
+      213: -5964808915163561033
+    second: Gates_17
+  - first:
+      213: 140620532122897582
+    second: Gates_18
+  - first:
+      213: -6403222358075814611
+    second: Gates_19
+  - first:
+      213: 536220422059684302
+    second: Gates_20
+  - first:
+      213: 6117302311096249229
+    second: Gates_21
+  - first:
+      213: 1747234075347194991
+    second: Gates_22
+  - first:
+      213: 1639544160370105432
+    second: Gates_23
+  - first:
+      213: 109060987020789967
+    second: Gates_24
+  - first:
+      213: -5754166124795077445
+    second: Gates_25
+  - first:
+      213: 6255039827024392335
+    second: Gates_26
+  - first:
+      213: -1578400114160791171
+    second: Gates_27
+  - first:
+      213: -6258589951463726957
+    second: Gates_28
+  - first:
+      213: -1362707832839564979
+    second: Gates_29
+  - first:
+      213: 3115301676820674991
+    second: Gates_30
+  - first:
+      213: 8513406003910168185
+    second: Gates_31
+  - first:
+      213: -4009117151589057488
+    second: Gates_32
+  - first:
+      213: -8573187227084795609
+    second: Gates_33
+  - first:
+      213: 1336894844478375981
+    second: Gates_34
+  - first:
+      213: 3062716199836723125
+    second: Gates_35
+  - first:
+      213: 7486839299087337822
+    second: Gates_36
+  - first:
+      213: -2139001093533244030
+    second: Gates_37
+  - first:
+      213: 7356989996193016473
+    second: Gates_38
+  - first:
+      213: 8684818907663194158
+    second: Gates_39
+  - first:
+      213: 119674866036977802
+    second: Gates_40
+  - first:
+      213: -5218849015698157876
+    second: Gates_41
+  - first:
+      213: 8913526907170109387
+    second: Gates_42
+  - first:
+      213: 7911592462402532439
+    second: Gates_43
+  - first:
+      213: 3422801708795893873
+    second: Gates_44
+  - first:
+      213: -555567149124069127
+    second: Gates_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gates_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 594
+        width: 451
+        height: 660
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d23e5673d61cf3e10800000000000000
+      internalID: 2179673419495629613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_1
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1181
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f230f0af3b68e00800000000000000
+      internalID: 1046721849985281810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_2
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 819
+        width: 317
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c11e0011e9884d80800000000000000
+      internalID: -8266205516308540991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_3
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 761
+        width: 453
+        height: 493
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b1f13201f205630800000000000000
+      internalID: 3913679822540184414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_4
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1100
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ad0ebb364aa62f0800000000000000
+      internalID: -978789220738868621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_5
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 859
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6973c90cc3c7ada60800000000000000
+      internalID: 7699603113314629526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_6
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 391
+        width: 155
+        height: 449
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254e030cfaebf3040800000000000000
+      internalID: 4629628604013143122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_7
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 827
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92ddc35dd6083840800000000000000
+      internalID: 5203916917090144925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_8
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 793
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9eb46d8cd7c6db0800000000000000
+      internalID: -4797321201514190389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_9
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 806
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9530a4dd9989e5d0800000000000000
+      internalID: -3032741563087178337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_10
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 403
+        width: 407
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfda89f99709518b0800000000000000
+      internalID: -5182076944176861701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_11
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 781
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b71489164c236b0800000000000000
+      internalID: -5317972286525834481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_12
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 737
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d01f3217f3d78d0800000000000000
+      internalID: -2847049634261430945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_13
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 757
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72cdca15fc5dbb90800000000000000
+      internalID: -7224516019445972353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_14
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 759
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a380494a5dd159e0800000000000000
+      internalID: -1634281809913019485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_15
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 316
+        width: 409
+        height: 446
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2567e75ade0157ab0800000000000000
+      internalID: -5011080397509986734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 722
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537aed045feb411a0800000000000000
+      internalID: -6839631973504342219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_17
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 722
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3c79205edb83da0800000000000000
+      internalID: -5964808915163561033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_18
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 658
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaccf4101a593f100800000000000000
+      internalID: 140620532122897582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_19
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 662
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d4d09e03f2327a0800000000000000
+      internalID: -6403222358075814611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_20
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 670
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec17d2202a9017700800000000000000
+      internalID: 536220422059684302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_21
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 662
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b61948a0605e450800000000000000
+      internalID: 6117302311096249229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_22
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 672
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f641780622c6f3810800000000000000
+      internalID: 1747234075347194991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_23
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 640
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c1d682ab4d0c610800000000000000
+      internalID: 1639544160370105432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_24
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 641
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc84a3ec366738100800000000000000
+      internalID: 109060987020789967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_25
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 610
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcd00975681520b0800000000000000
+      internalID: -5754166124795077445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_26
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 609
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80b5b1059d5ec650800000000000000
+      internalID: 6255039827024392335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_27
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 610
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71920a7575681ae0800000000000000
+      internalID: -1578400114160791171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_28
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 584
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390ec2c39950529a0800000000000000
+      internalID: -6258589951463726957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_29
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 531
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4194fa2270b61de0800000000000000
+      internalID: -1362707832839564979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_30
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 513
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa933179e56cb3b20800000000000000
+      internalID: 3115301676820674991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_31
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 546
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e4eb397a1b52670800000000000000
+      internalID: 8513406003910168185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_32
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 387
+        width: 54
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cbb9c1131cc58c0800000000000000
+      internalID: -4009117151589057488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 75
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721d1b0c3abe50980800000000000000
+      internalID: -8573187227084795609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_34
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 463
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d284f2327ca9d8210800000000000000
+      internalID: 1336894844478375981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_35
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 493
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b72a132824f08a20800000000000000
+      internalID: 3062716199836723125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_36
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 499
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e590980fca896e760800000000000000
+      internalID: 7486839299087337822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_37
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 483
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28567cd96ddb052e0800000000000000
+      internalID: -2139001093533244030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_38
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 471
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99aef2b2c67491660800000000000000
+      internalID: 7356989996193016473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_39
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 457
+        width: 44
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e285cd948cca68870800000000000000
+      internalID: 8684818907663194158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_40
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 429
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a803da618ab29a100800000000000000
+      internalID: 119674866036977802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_41
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 0
+        width: 379
+        height: 423
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce0aea887ce297b0800000000000000
+      internalID: -5218849015698157876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_42
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 182
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7b2c50f7533bb70800000000000000
+      internalID: 8913526907170109387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_43
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 375
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75439295d6f9bcd60800000000000000
+      internalID: 7911592462402532439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_44
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 103
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1781165f40c308f20800000000000000
+      internalID: 3422801708795893873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gates_45
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 89
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f855931f9a3a48f0800000000000000
+      internalID: -555567149124069127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gates_0: 2179673419495629613
+      Gates_1: 1046721849985281810
+      Gates_10: -5182076944176861701
+      Gates_11: -5317972286525834481
+      Gates_12: -2847049634261430945
+      Gates_13: -7224516019445972353
+      Gates_14: -1634281809913019485
+      Gates_15: -5011080397509986734
+      Gates_16: -6839631973504342219
+      Gates_17: -5964808915163561033
+      Gates_18: 140620532122897582
+      Gates_19: -6403222358075814611
+      Gates_2: -8266205516308540991
+      Gates_20: 536220422059684302
+      Gates_21: 6117302311096249229
+      Gates_22: 1747234075347194991
+      Gates_23: 1639544160370105432
+      Gates_24: 109060987020789967
+      Gates_25: -5754166124795077445
+      Gates_26: 6255039827024392335
+      Gates_27: -1578400114160791171
+      Gates_28: -6258589951463726957
+      Gates_29: -1362707832839564979
+      Gates_3: 3913679822540184414
+      Gates_30: 3115301676820674991
+      Gates_31: 8513406003910168185
+      Gates_32: -4009117151589057488
+      Gates_33: -8573187227084795609
+      Gates_34: 1336894844478375981
+      Gates_35: 3062716199836723125
+      Gates_36: 7486839299087337822
+      Gates_37: -2139001093533244030
+      Gates_38: 7356989996193016473
+      Gates_39: 8684818907663194158
+      Gates_4: -978789220738868621
+      Gates_40: 119674866036977802
+      Gates_41: -5218849015698157876
+      Gates_42: 8913526907170109387
+      Gates_43: 7911592462402532439
+      Gates_44: 3422801708795893873
+      Gates_45: -555567149124069127
+      Gates_5: 7699603113314629526
+      Gates_6: 4629628604013143122
+      Gates_7: 5203916917090144925
+      Gates_8: -4797321201514190389
+      Gates_9: -3032741563087178337
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

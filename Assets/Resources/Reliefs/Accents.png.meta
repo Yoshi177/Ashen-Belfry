@@ -1,0 +1,3071 @@
+fileFormatVersion: 2
+guid: dd3c10ff4ff485043aadd33b9e77f0be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6772701768926125435
+    second: Accents_0
+  - first:
+      213: 1305111507969968484
+    second: Accents_1
+  - first:
+      213: 3948586323200982476
+    second: Accents_2
+  - first:
+      213: -1947281607197752521
+    second: Accents_3
+  - first:
+      213: 2394202016116327061
+    second: Accents_4
+  - first:
+      213: -4627044649654901621
+    second: Accents_5
+  - first:
+      213: -1836488043992472773
+    second: Accents_6
+  - first:
+      213: 300307876323412357
+    second: Accents_7
+  - first:
+      213: -1516007468082629487
+    second: Accents_8
+  - first:
+      213: 7103378449244933871
+    second: Accents_9
+  - first:
+      213: 7550960888588469587
+    second: Accents_10
+  - first:
+      213: 523005230042278800
+    second: Accents_11
+  - first:
+      213: 5554187499850907766
+    second: Accents_12
+  - first:
+      213: 3947032467832889513
+    second: Accents_13
+  - first:
+      213: -6563716702842552751
+    second: Accents_14
+  - first:
+      213: 9211559113510851270
+    second: Accents_15
+  - first:
+      213: -5193104098119900633
+    second: Accents_16
+  - first:
+      213: -4992628636882814100
+    second: Accents_17
+  - first:
+      213: -8821069468641189141
+    second: Accents_18
+  - first:
+      213: -7860619583286809825
+    second: Accents_19
+  - first:
+      213: -4471148369271763406
+    second: Accents_20
+  - first:
+      213: -8190622704937897999
+    second: Accents_21
+  - first:
+      213: 562003750504114300
+    second: Accents_22
+  - first:
+      213: 9021454294592343816
+    second: Accents_23
+  - first:
+      213: 4371135824523471966
+    second: Accents_24
+  - first:
+      213: -3542800075715852043
+    second: Accents_25
+  - first:
+      213: -8873853318612883542
+    second: Accents_26
+  - first:
+      213: -6973177530956458154
+    second: Accents_27
+  - first:
+      213: -7849212108003431493
+    second: Accents_28
+  - first:
+      213: -7493783429931855292
+    second: Accents_29
+  - first:
+      213: 3662897389313345213
+    second: Accents_30
+  - first:
+      213: 4190395616511273046
+    second: Accents_31
+  - first:
+      213: 1740835761543533505
+    second: Accents_32
+  - first:
+      213: -160548191731105076
+    second: Accents_33
+  - first:
+      213: 2388600093968913918
+    second: Accents_34
+  - first:
+      213: 666616033260686029
+    second: Accents_35
+  - first:
+      213: 1127755298369341718
+    second: Accents_36
+  - first:
+      213: 1344080661190385380
+    second: Accents_37
+  - first:
+      213: 1579254398718291417
+    second: Accents_38
+  - first:
+      213: -6848484835852036401
+    second: Accents_39
+  - first:
+      213: -5249765653127452356
+    second: Accents_40
+  - first:
+      213: 3195388305162910695
+    second: Accents_41
+  - first:
+      213: 4406563001908761526
+    second: Accents_42
+  - first:
+      213: 4673682192495259951
+    second: Accents_43
+  - first:
+      213: 2319690121791869191
+    second: Accents_44
+  - first:
+      213: -7877740225996156949
+    second: Accents_45
+  - first:
+      213: 5536253275870897455
+    second: Accents_46
+  - first:
+      213: 6245024173600381753
+    second: Accents_47
+  - first:
+      213: -7479374313776795275
+    second: Accents_48
+  - first:
+      213: -3845287978950437005
+    second: Accents_49
+  - first:
+      213: 5741170733772550161
+    second: Accents_50
+  - first:
+      213: -2466560991149075709
+    second: Accents_51
+  - first:
+      213: 65685311233294962
+    second: Accents_52
+  - first:
+      213: -1503253976264562081
+    second: Accents_53
+  - first:
+      213: -8776533926118349637
+    second: Accents_54
+  - first:
+      213: 7787672849248465884
+    second: Accents_55
+  - first:
+      213: 929938152054454900
+    second: Accents_56
+  - first:
+      213: -6074303171938530647
+    second: Accents_57
+  - first:
+      213: 7348038834948071659
+    second: Accents_58
+  - first:
+      213: 1380315952154943195
+    second: Accents_59
+  - first:
+      213: -1868958507779099503
+    second: Accents_60
+  - first:
+      213: -7846923877505890846
+    second: Accents_61
+  - first:
+      213: 8145406477716916916
+    second: Accents_62
+  - first:
+      213: -2114474897007405447
+    second: Accents_63
+  - first:
+      213: -1874236828876204954
+    second: Accents_64
+  - first:
+      213: 4838290380206243799
+    second: Accents_65
+  - first:
+      213: -9013223215520136219
+    second: Accents_66
+  - first:
+      213: 6193285482536730406
+    second: Accents_67
+  - first:
+      213: 550155465721619139
+    second: Accents_68
+  - first:
+      213: -842524026512330887
+    second: Accents_69
+  - first:
+      213: -5603407267546725404
+    second: Accents_70
+  - first:
+      213: 316006412285939538
+    second: Accents_71
+  - first:
+      213: 8768067213932067113
+    second: Accents_72
+  - first:
+      213: 191671720303122456
+    second: Accents_73
+  - first:
+      213: 680511448814979128
+    second: Accents_74
+  - first:
+      213: 2287604985896611242
+    second: Accents_75
+  - first:
+      213: 1184208072021112614
+    second: Accents_76
+  - first:
+      213: -9155712180142255708
+    second: Accents_77
+  - first:
+      213: 4302459800909959525
+    second: Accents_78
+  - first:
+      213: 7521520185637722778
+    second: Accents_79
+  - first:
+      213: 4368650929341472128
+    second: Accents_80
+  - first:
+      213: 7701563402241397373
+    second: Accents_81
+  - first:
+      213: 5942255349702012413
+    second: Accents_82
+  - first:
+      213: 2329819527175579066
+    second: Accents_83
+  - first:
+      213: -7409019020691576278
+    second: Accents_84
+  - first:
+      213: 987550296798526952
+    second: Accents_85
+  - first:
+      213: -3581400748456727028
+    second: Accents_86
+  - first:
+      213: 5403834454165456747
+    second: Accents_87
+  - first:
+      213: 7246222124953646689
+    second: Accents_88
+  - first:
+      213: 1340023660892848627
+    second: Accents_89
+  - first:
+      213: -8937377256436870395
+    second: Accents_90
+  - first:
+      213: 4338660383270058087
+    second: Accents_91
+  - first:
+      213: 91563810036964182
+    second: Accents_92
+  - first:
+      213: -5379157402504541744
+    second: Accents_93
+  - first:
+      213: 1795984044876625019
+    second: Accents_94
+  - first:
+      213: 8389962119291185699
+    second: Accents_95
+  - first:
+      213: 217075910852179939
+    second: Accents_96
+  - first:
+      213: 6159825798452126366
+    second: Accents_97
+  - first:
+      213: -3879151708173881462
+    second: Accents_98
+  - first:
+      213: 2353093076769401477
+    second: Accents_99
+  - first:
+      213: -2846794572217078216
+    second: Accents_100
+  - first:
+      213: -8101504822454254360
+    second: Accents_101
+  - first:
+      213: -3410402676206618382
+    second: Accents_102
+  - first:
+      213: 5419132645502356162
+    second: Accents_103
+  - first:
+      213: 8024772168317284704
+    second: Accents_104
+  - first:
+      213: 4768863806803923589
+    second: Accents_105
+  - first:
+      213: 6779696582921936997
+    second: Accents_106
+  - first:
+      213: -2950345311093460350
+    second: Accents_107
+  - first:
+      213: -7997680745454382312
+    second: Accents_108
+  - first:
+      213: 5844727179103060125
+    second: Accents_109
+  - first:
+      213: 8954376517535833795
+    second: Accents_110
+  - first:
+      213: 1333943346700466321
+    second: Accents_111
+  - first:
+      213: -7827616867121916970
+    second: Accents_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: -0.45
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Accents_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 491
+        width: 114
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d508220687dfd50800000000000000
+      internalID: 6772701768926125435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 667
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46903d07000bc1210800000000000000
+      internalID: 1305111507969968484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 803
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd3c5727523cc630800000000000000
+      internalID: 3948586323200982476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_3
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 785
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733835502bdd9f4e0800000000000000
+      internalID: -1947281607197752521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_4
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 670
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59243237c0ae93120800000000000000
+      internalID: 2394202016116327061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 804
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84a271086f69cfb0800000000000000
+      internalID: -4627044649654901621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_6
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 809
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33a397aadb7386e0800000000000000
+      internalID: -1836488043992472773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_7
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 392
+        width: 301
+        height: 495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58942832c68ea2400800000000000000
+      internalID: 300307876323412357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_8
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 698
+        width: 83
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194781c6d3f06fae0800000000000000
+      internalID: -1516007468082629487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 765
+        width: 25
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feec8647015449260800000000000000
+      internalID: 7103378449244933871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_10
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 623
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3550f25ebe66ac860800000000000000
+      internalID: 7550960888588469587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_11
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 332
+        width: 451
+        height: 555
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b67585c76124700800000000000000
+      internalID: 523005230042278800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_12
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 638
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67047809a10741d40800000000000000
+      internalID: 5554187499850907766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_13
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 709
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0ec120e1da6c630800000000000000
+      internalID: 3947032467832889513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_14
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 630
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e75c05f6ef8e4a0800000000000000
+      internalID: -6563716702842552751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_15
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 660
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c29354753806df70800000000000000
+      internalID: 9211559113510851270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_16
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 570
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72220f546536ee7b0800000000000000
+      internalID: -5193104098119900633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_17
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 626
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b3823f4be96bab0800000000000000
+      internalID: -4992628636882814100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_18
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 660
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be22996ed04459580800000000000000
+      internalID: -8821069468641189141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_19
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 660
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1be5b7e22879e290800000000000000
+      internalID: -7860619583286809825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_20
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 644
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e4d7f4f3a43f1c0800000000000000
+      internalID: -4471148369271763406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_21
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 634
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff6deeab00155e80800000000000000
+      internalID: -8190622704937897999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_22
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 670
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c782c37fe63acc700800000000000000
+      internalID: 562003750504114300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_23
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 633
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f499a12e4a23d70800000000000000
+      internalID: 9021454294592343816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_24
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 362
+        width: 501
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ca4b58fd469ac30800000000000000
+      internalID: 4371135824523471966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_25
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 729
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8cab80a1275dec0800000000000000
+      internalID: -3542800075715852043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_26
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 475
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa768232c6db9d480800000000000000
+      internalID: -8873853318612883542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_27
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 588
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657da972bfb4a3f90800000000000000
+      internalID: -6973177530956458154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_28
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 619
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbba2c7bc2ff11390800000000000000
+      internalID: -7849212108003431493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_29
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 721
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442143b9cabb00890800000000000000
+      internalID: -7493783429931855292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_30
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 684
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db64abac4c935d230800000000000000
+      internalID: 3662897389313345213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_31
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 668
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658228e8c96472a30800000000000000
+      internalID: 4190395616511273046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_32
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 692
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3591bd6e0b82810800000000000000
+      internalID: 1740835761543533505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_33
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 508
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2498e254e95cdf0800000000000000
+      internalID: -160548191731105076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_34
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 643
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef55b7f4123062120800000000000000
+      internalID: 2388600093968913918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_35
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 482
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca451810cb404900800000000000000
+      internalID: 666616033260686029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_36
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 725
+        width: 78
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6198ed0087796af00800000000000000
+      internalID: 1127755298369341718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_37
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 566
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee99b77d3227a210800000000000000
+      internalID: 1344080661190385380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_38
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 658
+        width: 88
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dda3952283aae510800000000000000
+      internalID: 1579254398718291417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_39
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 590
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6d36d935b45f0a0800000000000000
+      internalID: -6848484835852036401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_40
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 473
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39aa43f3f51527b0800000000000000
+      internalID: -5249765653127452356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_41
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 571
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb3ca0dbbc485c20800000000000000
+      internalID: 3195388305162910695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_42
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 515
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3962904b1472d30800000000000000
+      internalID: 4406563001908761526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_43
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 582
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21bfbc11314cd040800000000000000
+      internalID: 4673682192495259951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_44
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 594
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701136220e1313020800000000000000
+      internalID: 2319690121791869191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_45
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 525
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef81b4a005aca290800000000000000
+      internalID: -7877740225996156949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_46
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 513
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25a0e6a509b4dc40800000000000000
+      internalID: 5536253275870897455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_47
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 486
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b9d29f568caa650800000000000000
+      internalID: 6245024173600381753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_48
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 588
+        width: 45
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571372560bce33890800000000000000
+      internalID: -7479374313776795275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_49
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 819
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3775493d4fac2aac0800000000000000
+      internalID: -3845287978950437005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_50
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 194
+        width: 419
+        height: 693
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110b1654d5cbcaf40800000000000000
+      internalID: 5741170733772550161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_51
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 646
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30359b1d8d305cdd0800000000000000
+      internalID: -2466560991149075709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_52
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 823
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272850b417c59e000800000000000000
+      internalID: 65685311233294962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_53
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 568
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5aae81297e532be0800000000000000
+      internalID: -1503253976264562081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 470
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb42d8ee4ec733680800000000000000
+      internalID: -8776533926118349637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_55
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 463
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3b86e023f531c60800000000000000
+      internalID: 7787672849248465884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_56
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 475
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47af94082ddc7ec00800000000000000
+      internalID: 929938152054454900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_57
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 451
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa439ab27db3bba0800000000000000
+      internalID: -6074303171938530647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_58
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 463
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0ead8836a79f560800000000000000
+      internalID: 7348038834948071659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_59
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 467
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde10069b0ed72310800000000000000
+      internalID: 1380315952154943195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_60
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 318
+        width: 134
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194f1eba3202016e0800000000000000
+      internalID: -1868958507779099503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_61
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 457
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e50bb5ee402a1390800000000000000
+      internalID: -7846923877505890846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_62
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 421
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba8b77090c4a0170800000000000000
+      internalID: 8145406477716916916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_63
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 453
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976946db840e7a2e0800000000000000
+      internalID: -2114474897007405447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_64
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 444
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66411e5c88f5df5e0800000000000000
+      internalID: -1874236828876204954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_65
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 442
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dff168677f052340800000000000000
+      internalID: 4838290380206243799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_66
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 432
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e34e955d399ae280800000000000000
+      internalID: -9013223215520136219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_67
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 241
+        width: 160
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f7f2b3558f2f550800000000000000
+      internalID: 6193285482536730406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_68
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 408
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2a3913b7b82a700800000000000000
+      internalID: 550155465721619139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_69
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 392
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f200d9cd0ce44f0800000000000000
+      internalID: -842524026512330887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_70
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 410
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3090e37c2bc32b0800000000000000
+      internalID: -5603407267546725404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_71
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 408
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f8c0f582ea26400800000000000000
+      internalID: 316006412285939538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_72
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 418
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9297b250dae6ea970800000000000000
+      internalID: 8768067213932067113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_73
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 25
+        width: 229
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818d7220a64f8a200800000000000000
+      internalID: 191671720303122456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_74
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 412
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8380434ae89a17900800000000000000
+      internalID: 680511448814979128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_75
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 410
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aada7ca4d943fbf10800000000000000
+      internalID: 2287604985896611242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_76
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 394
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627f7f0a7f62f6010800000000000000
+      internalID: 1184208072021112614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_77
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 400
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a157ecf74060f080800000000000000
+      internalID: -9155712180142255708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_78
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 0
+        width: 336
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561d2adb46865bb30800000000000000
+      internalID: 4302459800909959525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_79
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 354
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9addd312cec16860800000000000000
+      internalID: 7521520185637722778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_80
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 366
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d1417cfd090ac30800000000000000
+      internalID: 4368650929341472128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_81
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 354
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d725fb51c1371ea60800000000000000
+      internalID: 7701563402241397373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_82
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 360
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd27a3d1c1277250800000000000000
+      internalID: 5942255349702012413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_83
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 370
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5a11c148e255020800000000000000
+      internalID: 2329819527175579066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_84
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 22
+        width: 445
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ae0919470ed2990800000000000000
+      internalID: -7409019020691576278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_85
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 340
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edf18e33cb74bd00800000000000000
+      internalID: 987550296798526952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_86
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 357
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e2bed8efe4c4ec0800000000000000
+      internalID: -3581400748456727028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_87
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 469
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b678c892ec64efa40800000000000000
+      internalID: 5403834454165456747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_88
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 340
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166307961a0cf8460800000000000000
+      internalID: 7246222124953646689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_89
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 344
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1032a7b68b89210800000000000000
+      internalID: 1340023660892848627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_90
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 321
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503dc6eccbe08f380800000000000000
+      internalID: -8937377256436870395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_91
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 330
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7683fd1a1a4063c30800000000000000
+      internalID: 4338660383270058087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_92
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 334
+        width: 22
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bd883dccc454100800000000000000
+      internalID: 91563810036964182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_93
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 325
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9cdc8a7d46955b0800000000000000
+      internalID: -5379157402504541744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_94
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 307
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74f32929fd9ce810800000000000000
+      internalID: 1795984044876625019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_95
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 307
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32aa55778122f6470800000000000000
+      internalID: 8389962119291185699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_96
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 319
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e773ab0465330300800000000000000
+      internalID: 217075910852179939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_97
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 305
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92a6037de81c7550800000000000000
+      internalID: 6159825798452126366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_98
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 293
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f2274f21c7a2ac0800000000000000
+      internalID: -3879151708173881462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_99
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 295
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a6544afadd7a020800000000000000
+      internalID: 2353093076769401477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_100
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 307
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ead766b672e78d0800000000000000
+      internalID: -2846794572217078216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_101
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 215
+        width: 60
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4008f994ca19f80800000000000000
+      internalID: -8101504822454254360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_102
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 223
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8b9a7c5d0dba0d0800000000000000
+      internalID: -3410402676206618382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_103
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 200
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca04e5ed60a43b40800000000000000
+      internalID: 5419132645502356162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_104
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 144
+        width: 48
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0613eff15c7bd5f60800000000000000
+      internalID: 8024772168317284704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_105
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 205
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582d3c2ad586e2240800000000000000
+      internalID: 4768863806803923589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_106
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 188
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560edfd2f12561e50800000000000000
+      internalID: 6779696582921936997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_107
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 90
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282f88732944e07d0800000000000000
+      internalID: -2950345311093460350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_108
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 36
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813d53c4cb7820190800000000000000
+      internalID: -7997680745454382312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_109
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 37
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9042871764ac1150800000000000000
+      internalID: 5844727179103060125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_110
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 15
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce92d81006544c70800000000000000
+      internalID: 8954376517535833795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_111
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 128
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198b392086e138210800000000000000
+      internalID: 1333943346700466321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Accents_112
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 0
+        width: 34
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3975d8ee7be5390800000000000000
+      internalID: -7827616867121916970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Accents_0: 6772701768926125435
+      Accents_1: 1305111507969968484
+      Accents_10: 7550960888588469587
+      Accents_100: -2846794572217078216
+      Accents_101: -8101504822454254360
+      Accents_102: -3410402676206618382
+      Accents_103: 5419132645502356162
+      Accents_104: 8024772168317284704
+      Accents_105: 4768863806803923589
+      Accents_106: 6779696582921936997
+      Accents_107: -2950345311093460350
+      Accents_108: -7997680745454382312
+      Accents_109: 5844727179103060125
+      Accents_11: 523005230042278800
+      Accents_110: 8954376517535833795
+      Accents_111: 1333943346700466321
+      Accents_112: -7827616867121916970
+      Accents_12: 5554187499850907766
+      Accents_13: 3947032467832889513
+      Accents_14: -6563716702842552751
+      Accents_15: 9211559113510851270
+      Accents_16: -5193104098119900633
+      Accents_17: -4992628636882814100
+      Accents_18: -8821069468641189141
+      Accents_19: -7860619583286809825
+      Accents_2: 3948586323200982476
+      Accents_20: -4471148369271763406
+      Accents_21: -8190622704937897999
+      Accents_22: 562003750504114300
+      Accents_23: 9021454294592343816
+      Accents_24: 4371135824523471966
+      Accents_25: -3542800075715852043
+      Accents_26: -8873853318612883542
+      Accents_27: -6973177530956458154
+      Accents_28: -7849212108003431493
+      Accents_29: -7493783429931855292
+      Accents_3: -1947281607197752521
+      Accents_30: 3662897389313345213
+      Accents_31: 4190395616511273046
+      Accents_32: 1740835761543533505
+      Accents_33: -160548191731105076
+      Accents_34: 2388600093968913918
+      Accents_35: 666616033260686029
+      Accents_36: 1127755298369341718
+      Accents_37: 1344080661190385380
+      Accents_38: 1579254398718291417
+      Accents_39: -6848484835852036401
+      Accents_4: 2394202016116327061
+      Accents_40: -5249765653127452356
+      Accents_41: 3195388305162910695
+      Accents_42: 4406563001908761526
+      Accents_43: 4673682192495259951
+      Accents_44: 2319690121791869191
+      Accents_45: -7877740225996156949
+      Accents_46: 5536253275870897455
+      Accents_47: 6245024173600381753
+      Accents_48: -7479374313776795275
+      Accents_49: -3845287978950437005
+      Accents_5: -4627044649654901621
+      Accents_50: 5741170733772550161
+      Accents_51: -2466560991149075709
+      Accents_52: 65685311233294962
+      Accents_53: -1503253976264562081
+      Accents_54: -8776533926118349637
+      Accents_55: 7787672849248465884
+      Accents_56: 929938152054454900
+      Accents_57: -6074303171938530647
+      Accents_58: 7348038834948071659
+      Accents_59: 1380315952154943195
+      Accents_6: -1836488043992472773
+      Accents_60: -1868958507779099503
+      Accents_61: -7846923877505890846
+      Accents_62: 8145406477716916916
+      Accents_63: -2114474897007405447
+      Accents_64: -1874236828876204954
+      Accents_65: 4838290380206243799
+      Accents_66: -9013223215520136219
+      Accents_67: 6193285482536730406
+      Accents_68: 550155465721619139
+      Accents_69: -842524026512330887
+      Accents_7: 300307876323412357
+      Accents_70: -5603407267546725404
+      Accents_71: 316006412285939538
+      Accents_72: 8768067213932067113
+      Accents_73: 191671720303122456
+      Accents_74: 680511448814979128
+      Accents_75: 2287604985896611242
+      Accents_76: 1184208072021112614
+      Accents_77: -9155712180142255708
+      Accents_78: 4302459800909959525
+      Accents_79: 7521520185637722778
+      Accents_8: -1516007468082629487
+      Accents_80: 4368650929341472128
+      Accents_81: 7701563402241397373
+      Accents_82: 5942255349702012413
+      Accents_83: 2329819527175579066
+      Accents_84: -7409019020691576278
+      Accents_85: 987550296798526952
+      Accents_86: -3581400748456727028
+      Accents_87: 5403834454165456747
+      Accents_88: 7246222124953646689
+      Accents_89: 1340023660892848627
+      Accents_9: 7103378449244933871
+      Accents_90: -8937377256436870395
+      Accents_91: 4338660383270058087
+      Accents_92: 91563810036964182
+      Accents_93: -5379157402504541744
+      Accents_94: 1795984044876625019
+      Accents_95: 8389962119291185699
+      Accents_96: 217075910852179939
+      Accents_97: 6159825798452126366
+      Accents_98: -3879151708173881462
+      Accents_99: 2353093076769401477
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

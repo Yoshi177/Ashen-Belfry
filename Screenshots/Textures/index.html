@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пепельный звон · Атлас замка</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#100f14;color:#f8e6c6;font:16px Georgia,serif}main{width:min(1280px,96%);margin:2em auto}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}small{color:#d39d65;letter-spacing:.18em}h1{font-size:clamp(23px,3vw,34px);font-weight:normal;margin:.3em 0 .6em}
+button,a{color:inherit;font:inherit;cursor:pointer}button{border:1px solid #554331;background:#19161c;padding:.6em}
+button:hover,button[aria-current=true]{border-color:#e4b46a;background:#3c2326}
+figure{margin:0;position:relative;aspect-ratio:16/9;background:#08070a;outline:1px solid #56452f}
+figure img,figure input{position:absolute;inset:0;width:100%;height:100%;margin:0}
+input{cursor:ew-resize;opacity:0}figure:focus-within{outline:2px solid #fff4cf}
+#divider{position:absolute;width:2px;top:0;bottom:0;background:#fff2ca;box-shadow:0 0 5px #000}
+#divider:after{content:'↔';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:7px;background:#1a1012;border:1px solid #fff2ca;border-radius:50%}
+footer{padding:1em 0;color:#dcbf99}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,42%),1fr));gap:10px}nav button{padding:0 0 .65em;overflow:hidden}nav img{display:block;width:100%;margin-bottom:.55em}nav button span{color:#dfac6b}p{color:#b6a796}
+</style><main><header><div><small>ПЕПЕЛЬНЫЙ ЗВОН　 /　 АТЛАС ЗАМКА</small><h1 id="title"></h1></div>
+<div><button id="prev" aria-label="Предыдущая">←</button> <button id="next" aria-label="Следующая">→</button></div></header>
+<figure><img id="after" alt="Новая версия"><div id="cover"><img id="before" alt="Прежняя версия"><div id="divider"></div>
+<input type="range" min="0" max="100" value="35" aria-label="Слева прежняя версия, справа новая"></div></figure>
+<footer><span id="hint"></span><a id="full" target="_blank">Открыть PNG ↗</a></footer>
+<nav id="rooms"></nav><p>◆　Можно сравнить обе версии. Все кадры сняты в Unity.</p></main>
+<script>
+const rooms=[["Sewer","Канализация",true],["Ascent","Путь на поверхность",false],["Surface","Поверхность",false],["Gardens","Сады перед замком",true],["Entrance","Вход в замок",false],["Reception","Приёмная в замке",false],["Cellar","Подвалы с бочками вина",true],["Dungeon","Жуткая темница",false],["Pantry","Кладовка с едой",false],["Kitchen","Кухня",false],["Hall","Большой зал",true],["Gallery","Галерея",false],["Refuge","Убежище",false],["Lounge","Гостиная",false],["Balcony","Балкон",false],["Attic","Чердак",false],["Roof","Крыша с боссом",true],["Cistern","Затопленная цистерна",false],["Glasshouse","Лунная оранжерея",false],["Ossuary","Костница",false],["Forge","Литейная",true],["Archive","Запретный архив",false],["Orrery","Обсерватория",false]];
+const el=id=>document.getElementById(id);
+let current=10;
+const slider=document.querySelector('input');
+function slide(){
+ el('before').style.clipPath='inset(0 '+(100-slider.value)+'% 0 0)';
+ el('divider').style.left=slider.value+'%';
+}
+slider.oninput=slide;
+function choose(index){
+ current=(index+rooms.length)%rooms.length;
+ const [name,title,compare]=rooms[current];
+ el('title').textContent=title;
+ el('after').src=el('full').href='After/'+name+'.png';
+ el('cover').hidden=!compare;
+ if(compare)el('before').src='Before/'+name+'.png';
+ el('hint').textContent=compare?'До　←　Передвиньте разделитель　→　После':(current+1)+' / 23';
+ Array.from(el('rooms').children).forEach((btn,i)=>btn.setAttribute('aria-current',i===current));
+ slide();
+}
+rooms.forEach(([name,title,compare],i)=>{
+ const btn=document.createElement('button');
+ btn.innerHTML='<img loading="lazy" alt="" src="After/'+name+'.png">'+(compare?'<span>◆ </span>':'')+title;
+ btn.onclick=()=>{choose(i);window.scrollTo(0,0)};
+ el('rooms').appendChild(btn);
+});
+el('prev').onclick=()=>choose(current-1);
+el('next').onclick=()=>choose(current+1);
+choose(current);
+</script></html>

@@ -1,0 +1,757 @@
+fileFormatVersion: 2
+guid: 259117abaf82f6547a35cc0f507bed3c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3337534322604321699
+    second: Mourning_0
+  - first:
+      213: -8575359478401053399
+    second: Mourning_1
+  - first:
+      213: -3250375415707455445
+    second: Mourning_2
+  - first:
+      213: 8574592934039745356
+    second: Mourning_3
+  - first:
+      213: -7035885905549510581
+    second: Mourning_4
+  - first:
+      213: -836421182713111138
+    second: Mourning_5
+  - first:
+      213: 6926588869529522539
+    second: Mourning_6
+  - first:
+      213: -9145568817049800571
+    second: Mourning_7
+  - first:
+      213: 428422934194359897
+    second: Mourning_8
+  - first:
+      213: -6473830529067669983
+    second: Mourning_9
+  - first:
+      213: 8160739161247627038
+    second: Mourning_10
+  - first:
+      213: -8623329750047735470
+    second: Mourning_11
+  - first:
+      213: 1736839777560658474
+    second: Mourning_12
+  - first:
+      213: -6571007633213209030
+    second: Mourning_13
+  - first:
+      213: -8959627720019776254
+    second: Mourning_14
+  - first:
+      213: -8062855946379426789
+    second: Mourning_15
+  - first:
+      213: -4568830540851231544
+    second: Mourning_16
+  - first:
+      213: -7566245586531786750
+    second: Mourning_17
+  - first:
+      213: -5575201228378342305
+    second: Mourning_18
+  - first:
+      213: 6261284573949568626
+    second: Mourning_19
+  - first:
+      213: -2511797223991291646
+    second: Mourning_20
+  - first:
+      213: -318137911774501724
+    second: Mourning_21
+  - first:
+      213: 4743894363757084879
+    second: Mourning_22
+  - first:
+      213: 4726377409508644031
+    second: Mourning_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mourning_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 0
+        width: 454
+        height: 708
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab218c88cd415e20800000000000000
+      internalID: 3337534322604321699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_1
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 699
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d40a41df33ef880800000000000000
+      internalID: -8575359478401053399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_2
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 697
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b203818d7c854e2d0800000000000000
+      internalID: -3250375415707455445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_3
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 687
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c437307e7d21ff670800000000000000
+      internalID: 8574592934039745356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 688
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b483b8feb038b5e90800000000000000
+      internalID: -7035885905549510581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_5
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 0
+        width: 484
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9dd5c9ad5f6464f0800000000000000
+      internalID: -836421182713111138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_6
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 692
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b615b71d0ef202060800000000000000
+      internalID: 6926588869529522539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 0
+        width: 653
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5807bdebd99641180800000000000000
+      internalID: -9145568817049800571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_8
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 694
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e0946836012f500800000000000000
+      internalID: 428422934194359897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_9
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 0
+        width: 592
+        height: 724
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126a7d20f655826a0800000000000000
+      internalID: -6473830529067669983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_10
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 669
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17b8ca9705c04170800000000000000
+      internalID: 8160739161247627038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_11
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 671
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251c85bd747c35880800000000000000
+      internalID: -8623329750047735470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_12
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 680
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a228545539e7a1810800000000000000
+      internalID: 1736839777560658474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_13
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 670
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3642fd4f571fc4a0800000000000000
+      internalID: -6571007633213209030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_14
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 679
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d6a7c0f0209a380800000000000000
+      internalID: -8959627720019776254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_15
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 659
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1488e05c3bfa1090800000000000000
+      internalID: -8062855946379426789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_16
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 679
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c44b9d64d04890c0800000000000000
+      internalID: -4568830540851231544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_17
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 616
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200e76b0abb4ff690800000000000000
+      internalID: -7566245586531786750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_18
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 670
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cff2f7508e0a2b0800000000000000
+      internalID: -5575201228378342305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_19
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 665
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276a5e3752d84e650800000000000000
+      internalID: 6261284573949568626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_20
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 643
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201df2c9bbd442dd0800000000000000
+      internalID: -2511797223991291646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_21
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 548
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4a81b314fb59bf0800000000000000
+      internalID: -318137911774501724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_22
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 33
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc008b32ac2b5d140800000000000000
+      internalID: 4743894363757084879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mourning_23
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 0
+        width: 57
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb491386637779140800000000000000
+      internalID: 4726377409508644031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mourning_0: 3337534322604321699
+      Mourning_1: -8575359478401053399
+      Mourning_10: 8160739161247627038
+      Mourning_11: -8623329750047735470
+      Mourning_12: 1736839777560658474
+      Mourning_13: -6571007633213209030
+      Mourning_14: -8959627720019776254
+      Mourning_15: -8062855946379426789
+      Mourning_16: -4568830540851231544
+      Mourning_17: -7566245586531786750
+      Mourning_18: -5575201228378342305
+      Mourning_19: 6261284573949568626
+      Mourning_2: -3250375415707455445
+      Mourning_20: -2511797223991291646
+      Mourning_21: -318137911774501724
+      Mourning_22: 4743894363757084879
+      Mourning_23: 4726377409508644031
+      Mourning_3: 8574592934039745356
+      Mourning_4: -7035885905549510581
+      Mourning_5: -836421182713111138
+      Mourning_6: 6926588869529522539
+      Mourning_7: -9145568817049800571
+      Mourning_8: 428422934194359897
+      Mourning_9: -6473830529067669983
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

@@ -1,0 +1,1329 @@
+fileFormatVersion: 2
+guid: 5612bfa8e823e124a9ec70b5e6498f7d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1659065225252701157
+    second: Steeples_0
+  - first:
+      213: 5465916490861529510
+    second: Steeples_1
+  - first:
+      213: -8544021151890483779
+    second: Steeples_2
+  - first:
+      213: -75209599269781222
+    second: Steeples_3
+  - first:
+      213: 224456765975497395
+    second: Steeples_4
+  - first:
+      213: -1442645561632189965
+    second: Steeples_5
+  - first:
+      213: -7771527248239574228
+    second: Steeples_6
+  - first:
+      213: -4673142872622422620
+    second: Steeples_7
+  - first:
+      213: -6569229643089407863
+    second: Steeples_8
+  - first:
+      213: -304935612991651254
+    second: Steeples_9
+  - first:
+      213: -3555330217590761938
+    second: Steeples_10
+  - first:
+      213: -5967419958468577397
+    second: Steeples_11
+  - first:
+      213: -2075258614195659064
+    second: Steeples_12
+  - first:
+      213: 7966899685747538792
+    second: Steeples_13
+  - first:
+      213: 3444065553765575900
+    second: Steeples_14
+  - first:
+      213: 7381571976794492297
+    second: Steeples_15
+  - first:
+      213: -9125805503749683281
+    second: Steeples_16
+  - first:
+      213: -1777914362260504982
+    second: Steeples_17
+  - first:
+      213: -133439202673027082
+    second: Steeples_18
+  - first:
+      213: -4898004063653929067
+    second: Steeples_19
+  - first:
+      213: -3093560557654325455
+    second: Steeples_20
+  - first:
+      213: 7742736251525024395
+    second: Steeples_21
+  - first:
+      213: 457304759752620005
+    second: Steeples_22
+  - first:
+      213: 1818306412271837193
+    second: Steeples_23
+  - first:
+      213: 4347124509680882788
+    second: Steeples_24
+  - first:
+      213: 4448714018270212123
+    second: Steeples_25
+  - first:
+      213: 5624453473897360056
+    second: Steeples_26
+  - first:
+      213: 4741309194226972887
+    second: Steeples_27
+  - first:
+      213: -829368510900543564
+    second: Steeples_28
+  - first:
+      213: 9116113745019318406
+    second: Steeples_29
+  - first:
+      213: -1249429382030214925
+    second: Steeples_30
+  - first:
+      213: -7694105489060597891
+    second: Steeples_31
+  - first:
+      213: 28734998665789902
+    second: Steeples_32
+  - first:
+      213: 4654405296153518479
+    second: Steeples_33
+  - first:
+      213: 1705075519840005040
+    second: Steeples_34
+  - first:
+      213: 2113792516000484505
+    second: Steeples_35
+  - first:
+      213: 5420138049757269297
+    second: Steeples_36
+  - first:
+      213: -3182514048979342500
+    second: Steeples_37
+  - first:
+      213: -1108997024934191493
+    second: Steeples_38
+  - first:
+      213: 4376981419722708959
+    second: Steeples_39
+  - first:
+      213: 6512497360813009782
+    second: Steeples_40
+  - first:
+      213: -6498542482028098068
+    second: Steeples_41
+  - first:
+      213: 6856420611050525576
+    second: Steeples_42
+  - first:
+      213: -1895107933480620982
+    second: Steeples_43
+  - first:
+      213: 4422662346040990888
+    second: Steeples_44
+  - first:
+      213: 6372473021849391859
+    second: Steeples_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Steeples_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 622
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cfb9db7f0d9f8e0800000000000000
+      internalID: -1659065225252701157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1159
+        width: 5
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a940c9b616dadb40800000000000000
+      internalID: 5465916490861529510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_2
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1197
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5d420d70a8d6980800000000000000
+      internalID: -8544021151890483779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_3
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 0
+        width: 628
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1143d7944dc4fef0800000000000000
+      internalID: -75209599269781222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_4
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1156
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba076b4d3e6d1300800000000000000
+      internalID: 224456765975497395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_5
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1209
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f19e125181bafbe0800000000000000
+      internalID: -1442645561632189965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_6
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1163
+        width: 75
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23496e942df52490800000000000000
+      internalID: -7771527248239574228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_7
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1146
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a521b41159a52fb0800000000000000
+      internalID: -4673142872622422620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_8
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1132
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98090b3e17865d4a0800000000000000
+      internalID: -6569229643089407863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1060
+        width: 6
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a424444fca6a4cbf0800000000000000
+      internalID: -304935612991651254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_10
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1068
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e265a49010ee8aec0800000000000000
+      internalID: -3555330217590761938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_11
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 807
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8777ed1a277f2da0800000000000000
+      internalID: -5967419958468577397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_12
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 802
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce5ccb19433333e0800000000000000
+      internalID: -2075258614195659064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_13
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 789
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b3722cd0d109e60800000000000000
+      internalID: 7966899685747538792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_14
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 765
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc2b5baf57cbcf20800000000000000
+      internalID: 3444065553765575900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_15
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 789
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d40d88a9c907660800000000000000
+      internalID: 7381571976794492297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_16
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 775
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa702b3be30aa5180800000000000000
+      internalID: -9125805503749683281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_17
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 708
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6eb56cae449357e0800000000000000
+      internalID: -1777914362260504982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_18
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 712
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7109d80cde52ef0800000000000000
+      internalID: -133439202673027082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_19
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 705
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fdc7d314bc60cb0800000000000000
+      internalID: -4898004063653929067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_20
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 720
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137cadd20177115d0800000000000000
+      internalID: -3093560557654325455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_21
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 690
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a40b51999b37b60800000000000000
+      internalID: 7742736251525024395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_22
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 703
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7762f814ca85600800000000000000
+      internalID: 457304759752620005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_23
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 664
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90027445c0ceb3910800000000000000
+      internalID: 1818306412271837193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_24
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 660
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4645ce1a5b6145c30800000000000000
+      internalID: 4347124509680882788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_25
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 630
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10fb4e44d10dbd30800000000000000
+      internalID: 4448714018270212123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_26
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 641
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba2d5782a21e0e40800000000000000
+      internalID: 5624453473897360056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_27
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 641
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8313477938cc140800000000000000
+      internalID: 4741309194226972887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_28
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 612
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bfd0e7cbbd7d74f0800000000000000
+      internalID: -829368510900543564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_29
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 612
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680beefd621f28e70800000000000000
+      internalID: 9116113745019318406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_30
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 609
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f83728c89229aee0800000000000000
+      internalID: -1249429382030214925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_31
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 602
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fe824a2db093590800000000000000
+      internalID: -7694105489060597891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_32
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 495
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1881c3456166000800000000000000
+      internalID: 28734998665789902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_33
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 513
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f816dede4f4c79040800000000000000
+      internalID: 4654405296153518479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_34
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 519
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb2743c625a9a710800000000000000
+      internalID: 1705075519840005040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_35
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 181
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c861d0813b55d10800000000000000
+      internalID: 2113792516000484505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_36
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 118
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d4c51d6d2383b40800000000000000
+      internalID: 5420138049757269297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_37
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 79
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b65e9855075d3d0800000000000000
+      internalID: -3182514048979342500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_38
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 65
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e15dfd41d0c90f0800000000000000
+      internalID: -1108997024934191493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_39
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 63
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd79e0739692ebc30800000000000000
+      internalID: 4376981419722708959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_40
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 58
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67badef48d9016a50800000000000000
+      internalID: 6512497360813009782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_41
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 33
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced0ee81b0a80d5a0800000000000000
+      internalID: -6498542482028098068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_42
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 53
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88355580836e62f50800000000000000
+      internalID: 6856420611050525576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_43
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 35
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cecdd006933b5e0800000000000000
+      internalID: -1895107933480620982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 37
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8acd441b8f3706d30800000000000000
+      internalID: 4422662346040990888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steeples_45
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 17
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2d71853729f6850800000000000000
+      internalID: 6372473021849391859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Steeples_0: -1659065225252701157
+      Steeples_1: 5465916490861529510
+      Steeples_10: -3555330217590761938
+      Steeples_11: -5967419958468577397
+      Steeples_12: -2075258614195659064
+      Steeples_13: 7966899685747538792
+      Steeples_14: 3444065553765575900
+      Steeples_15: 7381571976794492297
+      Steeples_16: -9125805503749683281
+      Steeples_17: -1777914362260504982
+      Steeples_18: -133439202673027082
+      Steeples_19: -4898004063653929067
+      Steeples_2: -8544021151890483779
+      Steeples_20: -3093560557654325455
+      Steeples_21: 7742736251525024395
+      Steeples_22: 457304759752620005
+      Steeples_23: 1818306412271837193
+      Steeples_24: 4347124509680882788
+      Steeples_25: 4448714018270212123
+      Steeples_26: 5624453473897360056
+      Steeples_27: 4741309194226972887
+      Steeples_28: -829368510900543564
+      Steeples_29: 9116113745019318406
+      Steeples_3: -75209599269781222
+      Steeples_30: -1249429382030214925
+      Steeples_31: -7694105489060597891
+      Steeples_32: 28734998665789902
+      Steeples_33: 4654405296153518479
+      Steeples_34: 1705075519840005040
+      Steeples_35: 2113792516000484505
+      Steeples_36: 5420138049757269297
+      Steeples_37: -3182514048979342500
+      Steeples_38: -1108997024934191493
+      Steeples_39: 4376981419722708959
+      Steeples_4: 224456765975497395
+      Steeples_40: 6512497360813009782
+      Steeples_41: -6498542482028098068
+      Steeples_42: 6856420611050525576
+      Steeples_43: -1895107933480620982
+      Steeples_44: 4422662346040990888
+      Steeples_45: 6372473021849391859
+      Steeples_5: -1442645561632189965
+      Steeples_6: -7771527248239574228
+      Steeples_7: -4673142872622422620
+      Steeples_8: -6569229643089407863
+      Steeples_9: -304935612991651254
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

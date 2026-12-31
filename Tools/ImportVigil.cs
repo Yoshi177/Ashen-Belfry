@@ -1,0 +1,13 @@
+using UnityEditor;
+using UnityEngine;
+const string path="Assets/Resources/RedVigil.png";
+AssetDatabase.ImportAsset(path);
+var i=(TextureImporter)AssetImporter.GetAtPath(path);
+i.textureType=TextureImporterType.Default;
+i.npotScale=TextureImporterNPOTScale.None;
+i.textureCompression=TextureImporterCompression.Uncompressed;
+i.mipmapEnabled=false;i.isReadable=false;i.filterMode=FilterMode.Bilinear;
+i.maxTextureSize=2048;i.wrapMode=TextureWrapMode.Clamp;
+i.SaveAndReimport();
+var artwork=AssetDatabase.LoadAssetAtPath<Texture2D>(path);
+return artwork.width+" x "+artwork.height;
